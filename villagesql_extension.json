@@ -1,0 +1,10 @@
+{
+  "name": "{{crate_name}}",
+  "label": "{{crate_name}}",
+  "version": "0.1.0",
+  "description": "{{description}}",
+  "maturity": "dev",
+  "license": "{{license}}",
+  "author": "{{author}}",
+  "build_model": "cargo"
+}
